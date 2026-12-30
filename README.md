@@ -4,7 +4,7 @@
 
 [Website](https://deskline.dev) - [Docs](https://deskline.dev/docs) - [API reference](api.md)
 
-Deskline gives your application live access to Odoo, a accounting
+Deskline gives your application live access to Odoo, an accounting
 service, through one API. Records are read and written against the
 connected Odoo account as it changes. There is no synced copy and
 no cache layer between you and Odoo: a list call returns what the
